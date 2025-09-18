@@ -2,7 +2,8 @@ public class Juego{
 
     public List<Palabra> ListaPalabras;
     public List<Usuario> Jugadores;
-    Usuario JugadorActual;
+    public Usuario JugadorActual;
+    public Palabra PalabraActual;
     private static Random rnd = new Random();
 
 
@@ -56,10 +57,9 @@ public class Juego{
     }
 
     public void InicializarJuego(string usuario, int dificultad){
-        int cantidadIntentos=0;
-        string nombreActual = usuario;
-        JugadorActual.Nombre=nombreActual;
-        JugadorActual.cantidadIntentos=cantidadIntentos;
+
+        JugadorActual = new Usuario(usuario, 0);
+        PalabraActual = new Palabra(CargarPalabra(dificultad), dificultad);
 
     }
 

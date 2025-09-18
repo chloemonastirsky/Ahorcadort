@@ -19344,6 +19344,16 @@
       "FileKind": "mvc"
     },
     {
+      "FilePath": "z:\\Ahorcado\\Ahorcado\\Views\\Home\\Juego.cshtml",
+      "TargetPath": "Views\\Home\\Juego.cshtml",
+      "FileKind": "mvc"
+    },
+    {
+      "FilePath": "z:\\Ahorcado\\Ahorcado\\Views\\Home\\_Layout.cshtml",
+      "TargetPath": "Views\\Home\\_Layout.cshtml",
+      "FileKind": "mvc"
+    },
+    {
       "FilePath": "z:\\Ahorcado\\Ahorcado\\Views\\_ViewImports.cshtml",
       "TargetPath": "Views\\_ViewImports.cshtml",
       "FileKind": "mvc"
